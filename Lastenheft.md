@@ -22,21 +22,16 @@
 
 ## Inhalt
 1. Einführung und Zielbestimmung
-Ziel ist eine Java-Webapplikation die beliebig skalierbar und ohne Ausfallzeiten Ausführbar ist.
 2. Produktübersicht und Einsatz
- 1. Aktuelle Situation
- 2. Schnittstellen und Techniken
-3. Produktdetails
- 1. Allgemeine Anforderungen
- 2. Technische Anforderungen
+ 1. Schnittstellen und Techniken
+ 2. Anforderungen
 
 ## Einführung und Zielbestimmung
+Ziel ist eine Java-Webapplikation die beliebig skalierbar und ohne Ausfallzeiten ausführbar ist. Der Kunde soll sich in den Webshop einloggen können und Produkte in einen Warenkorb hinzufügen und bestellen. Auch bei einem Ausfall eines Servers soll der Warenkorb, auch ohne Login, bestehen bleiben.
 ## Produktübersicht und Einsatz
-### Aktuelle Situation
+Das Produkt umfasst eine Anwendung auf verteilten Systemen. Es besteht aus festen Servern und variable, manuell hinzufügbaren Servern. Es wird besonderes Gewicht auf Redundanz und Ausfallsicherheit gelegt.
 ### Schnittstellen und Techniken
-## Produktdetails
-### Allgemeine Anforderungen
-### Technische Anforderungen
+### Anforderungen
 
 
 
