@@ -22,6 +22,7 @@
 
 ## Inhalt
 1. Einführung und Zielbestimmung
+Ziel ist eine Java-Webapplikation die beliebig skalierbar und ohne Ausfallzeiten Ausführbar ist.
 2. Produktübersicht und Einsatz
  1. Aktuelle Situation
  2. Schnittstellen und Techniken
