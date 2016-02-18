@@ -19,6 +19,7 @@
 * Aktuelle Session soll auf allen Servern verfügbar sein
 * Benutzer soll mit nächststehender Infrastruktur bedient werden
 * 5 minütige Live-Demo in der letzten Vorlesung
+
 ## Inhalt
 1. Einführung und Zielbestimmung
 2. Produktübersicht und Einsatz
