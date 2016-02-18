@@ -33,6 +33,6 @@ Das Produkt umfasst eine Anwendung auf verteilten Systemen. Es besteht aus feste
 ### 2.1 Schnittstellen und Techniken
 Das Produkt soll als Java-Applikation auf mehreren Debian-Servern funktionieren. Es gibt sowohl feste Server als auch weitere die manuell hinzugeschaltet werden können.
 ### 2.2 Anforderungen
-Der Kunde bekommt die Möglichkeit Waren in den Warenkorb zu legen, sich einzuloggen, Bestellungen tätigen und den Bestellstatus einzusehen. Auch bei Ausfall eines Server bleiben die Daten des Kunden erhalten und direkt verfügbar, ohne Auswirkung auf den Kunden. Der Benutzer wird durch die nächstgelegene Infrastruktur bedient. Auch besonders großer Auslastung muss das System standhalten (bspl. Heise-DOS). Optional soll der Kunde eine Bestätigung seiner Bestellung per E-Mail erhalten.
+Der Kunde bekommt die Möglichkeit Waren in den Warenkorb zu legen, sich einzuloggen, Bestellungen tätigen und den Bestellstatus einzusehen. Auch bei Ausfall eines Server bleiben die Daten des Kunden erhalten und direkt verfügbar, ohne Auswirkung auf den Kunden. Der Benutzer wird durch die nächstgelegene Infrastruktur bedient. Auch besonders großer Auslastung muss das System standhalten (bspl. Heise-DOS). Optional soll der Kunde eine Bestätigung seiner Bestellung per E-Mail erhalten. Die Aktivitäten eines Nutzers sollen ausgezeichnet werden können.
 
 
