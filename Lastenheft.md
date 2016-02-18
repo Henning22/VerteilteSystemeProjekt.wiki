@@ -31,7 +31,7 @@ Ziel ist eine Java-Webapplikation die beliebig skalierbar und ohne Ausfallzeiten
 ## 2. Produktübersicht und Einsatz
 Das Produkt umfasst eine Anwendung auf verteilten Systemen. Es besteht aus festen Servern und variable, manuell hinzufügbaren Servern. Es wird besonderes Gewicht auf Redundanz und Ausfallsicherheit gelegt.
 ### 2.1 Schnittstellen und Techniken
-Das Produkt soll als Java-Applikation auf mehreren Debian-Servern funktionieren.
+Das Produkt soll als Java-Applikation auf mehreren Debian-Servern funktionieren. Es gibt sowohl feste Server als auch weitere die manuell hinzugeschaltet werden können.
 ### 2.2 Anforderungen
 Der Kunde bekommt die Möglichkeit Waren in den Warenkorb zu legen, sich einzuloggen, Bestellungen tätigen und den Bestellstatus einzusehen. Auch bei Ausfall eines Server bleiben die Daten des Kunden erhalten und direkt verfügbar, ohne Auswirkung auf den Kunden. Der Benutzer wird durch die nächstgelegene Infrastruktur bedient. Auch besonders großer Auslastung muss das System standhalten (bspl. Heise-DOS). Optional soll der Kunde eine Bestätigung seiner Bestellung per E-Mail erhalten.
 
