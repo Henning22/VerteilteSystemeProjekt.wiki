@@ -31,7 +31,8 @@ Ziel ist eine Java-Webapplikation die beliebig skalierbar und ohne Ausfallzeiten
 ## Produktübersicht und Einsatz
 Das Produkt umfasst eine Anwendung auf verteilten Systemen. Es besteht aus festen Servern und variable, manuell hinzufügbaren Servern. Es wird besonderes Gewicht auf Redundanz und Ausfallsicherheit gelegt.
 ### Schnittstellen und Techniken
+???
 ### Anforderungen
-
+Der Kunde bekommt die Möglichkeit Waren in den Warenkorb zu legen, sich einzuloggen, Bestellungen tätigen und den Bestellstatus einzusehen. Auch bei Ausfall eines Server bleiben die Daten des Kunden erhalten und direkt verfügbar, ohne Auswirkung auf den Kunden. Der Benutzer wird durch die nächstgelegene Infrastruktur bedient. Auch besonders großer Auslastung muss das System standhalten. 
 
 
